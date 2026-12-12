@@ -23,11 +23,15 @@ h1{
 <h1>超双六</h1>
 
 
-<form action="SugorokuServlet" method="POST">
-<input type="submit" value="サイコロを振る">
+<% if (Boolean.TRUE.equals(request.getAttribute("atGoal"))) { %>
+<p>ゴール！</p>
+<% } else { %>
+<form action="<%= response.encodeURL("SugorokuServlet") %>" method="POST">
+<button type="submit" name="action" value="roll">サイコロを振る</button>
 </form>
-<form action="SugorokuServlet" method="GET">
-<input type="submit" value="リスタート">
+<% } %>
+<form action="<%= response.encodeURL("SugorokuServlet") %>" method="POST">
+<button type="submit" name="action" value="restart">リスタート</button>
 </form>
 
 
