@@ -6,7 +6,6 @@
 
 <head>
 <meta charset="UTF-8">
-<link rel="stylesheet" href="Sugoroku.css">
 <title>超双六</title>
 <style type="text/css">
 h1{
